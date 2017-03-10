@@ -10,3 +10,27 @@ A job has six enumerable states defined as:
 * 3 = InProgress
 * 4 = Complete
 * 5 = Aborted
+
+## Assembly
+
+Assembly describes a job that is still under construction. I.e. a job has been created with the job builder service, but tasks are still being added to it. This is the only state in which tasks may be added.
+
+## Assigning
+
+Assigning describes a job that is has all the tasks added to it, but currently has no agent assigned to carry it out. An example of this would be a job in a job pool that can be assigned to any agent in the future.
+
+## Waiting
+
+Waiting describes a job that is assigned to a specific agent, but has not yet been started. An agent may have multiple waiting jobs against it.
+
+## InProgress
+
+InProgress describes a job that an agent is actively pursuing. 
+
+## Complete
+
+Complete describes a job that has been successfully completed.
+
+## Aborted
+
+Aborted describes a job that was aborted. A job can be aborted in any state other that completion. 
