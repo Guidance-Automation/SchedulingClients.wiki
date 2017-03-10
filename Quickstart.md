@@ -12,4 +12,4 @@ Firstly, enable the [[Port sharing service]] and then lets make sure our [[firew
 * Use the default IP Address of localhost (127.0.0.1), the default ports of 41916 for http and 41917 for tcp. Simply click *Start / Stop* to being hosting the endpoints.
 * The control will expand to include a list box of the hosted http endpoints:
 
-[[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/demoServerSHosting.png|alt=Demo Server Hosting]]
+[[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/demoServerHosting.png|alt=Demo Server Hosting]]
