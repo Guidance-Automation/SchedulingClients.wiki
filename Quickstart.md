@@ -15,6 +15,6 @@ Firstly, enable the [[Port sharing service]] and then lets make sure our [[firew
 [[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/demoServerHosting.png|alt=Demo Server Hosting]]
 
 * Finally confirm that the host is working by clicking on the list box button hosting the job builder service. 
-
+* Your web browser will start, and you should see the hosted job builder service:
 
 [[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/jobBuilderSvc.png|alt=Job Builder Service]]
