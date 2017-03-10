@@ -1,1 +1,14 @@
 When hosting services using either the default or custom [[port settings]], windows firewall will usually block the ports. Before following these steps, make sure that the [[Port sharing service]] is enabled.
+
+These instructions assume you are hosting the services on either Windows 7 or Windows 10.
+
+## Inbound rules
+
+1. Open *Windows Firewall with Advanced Security* by typing *Windows Firewall* into the search box and selecting the appropriate option. 
+2. Begin by clicking *Inbound Rules* in the tree view in the left window. The main window will pane will now display active firewall inbound rules.
+3. Right click on *Inbound Rules* in the tree view and select the *New Rule...* option on the context menu.
+4. The *New Inbound Rule Wizard* window is now displayed. Select *Port* as the type of rule you would like to create, then click *Next*.
+5. Select *TCP* for port type and select specific local ports. Enter *11002-11003, 41916-41918* in the text box, and click *Next*.
+
+
+## Outbound rules
