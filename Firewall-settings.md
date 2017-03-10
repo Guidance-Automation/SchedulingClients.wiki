@@ -29,4 +29,4 @@ the text box, and click Next.
 7. Ensure the *Domain, Private* and *Public* checkboxes are checked in the *Profile* section and
 click *Next*.
 8. Give the rule a suitable name, e.g. *Scheduling Services TCP Connection* and then click Finish.
-9. **Repeat steps 3-8, but in step 5, select *UDP* instead and in step 8, use the name Scheduling Services UDP Connection*.**
+9. **Repeat steps 3-8, but in step 5, select *UDP* instead and in step 8, use the name *Scheduling Services UDP Connection*.**
