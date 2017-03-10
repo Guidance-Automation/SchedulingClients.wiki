@@ -7,4 +7,4 @@ Firstly, enable the [[Port sharing service]] and then lets make sure our [[firew
 
 [[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/demoServerStartup.png|alt=Demo Server Startup]]
 
-* Use the default IP Address of localhost (127.0.0.1), the default ports of 41916 for http and 41917 for tcp. Simply click *Start/Stop* to being hosting the endpoints.
+* Use the default IP Address of localhost (127.0.0.1), the default ports of 41916 for http and 41917 for tcp. Simply click *Start / Stop* to being hosting the endpoints.
