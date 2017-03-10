@@ -1,4 +1,4 @@
-== Hosting a server ==
+## Hosting a server
 
 Firstly, enable the [[Port sharing service]] and then lets make sure our [[firewall settings]] are set appropriately.
 
@@ -13,3 +13,5 @@ Firstly, enable the [[Port sharing service]] and then lets make sure our [[firew
 * The control will expand to include a list box of the hosted http endpoints:
 
 [[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/demoServerHosting.png|alt=Demo Server Hosting]]
+
+* Finally confirm that the host is working by clicking on the list box button hosting the job builder service. 
