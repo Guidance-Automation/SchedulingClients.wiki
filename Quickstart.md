@@ -5,5 +5,5 @@ Firstly, enable the [[Port sharing service]] and then lets make sure our [[firew
 * Install the most recent demo server, via <code>Scheduling Services Demo Server Installer.exe</code>
 * Start *Scheduling Services Demo Server* on your local machine.
 
-[[https://github.com/GuidanceAutomation/SchedulingClients/master/_wikiAssets/_images/demoServerStartup.png|alt=Demo Server Startup]]
+[[https://github.com/GuidanceAutomation/repository/SchedulingClients/master/_wikiAssets/_images/demoServerStartup.png|alt=Demo Server Startup]]
 
