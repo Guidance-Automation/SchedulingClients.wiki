@@ -1,0 +1,1 @@
+Copyright Guidance Automation Ltd
