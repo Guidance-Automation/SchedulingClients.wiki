@@ -1,5 +1,5 @@
 A scheduling server will by default use the following ports:
 
-* Http - 41916
-* Tcp - 41917
-* Udp - 41918
+* 41916 - Http
+* 41917 - Tcp
+* 41918 - Udp
