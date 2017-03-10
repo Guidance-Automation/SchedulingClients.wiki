@@ -1,0 +1,1 @@
+When hosting services using either the default or custom [[port settings]], windows firewall will usually block the ports. Before following these steps, make sure that the [[Port sharing service]] is enabled.
