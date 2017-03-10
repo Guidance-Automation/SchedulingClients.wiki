@@ -1,0 +1,1 @@
+Firstly, lets make sure our [[firewall settings]] are set appropriately.
