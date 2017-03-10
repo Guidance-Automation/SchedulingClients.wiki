@@ -4,3 +4,5 @@ Firstly, enable the [[Port sharing service]] and then lets make sure our [[firew
 * Navigate to the <code>./Demo Servers</code> directory.
 * Install the most recent demo server, via <code>Scheduling Services Demo Server Installer.exe</code>
 * Start *Scheduling Services Demo Server* on your local machine.
+
+
