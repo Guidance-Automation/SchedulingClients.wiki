@@ -1,1 +1,1 @@
-Firstly, lets make sure our [[firewall settings]] are set appropriately.
+Firstly, enable the [[Port sharing service]] and then lets make sure our [[firewall settings]] are set appropriately.
