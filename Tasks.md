@@ -3,3 +3,30 @@ Tasks are defined as components of a job which can independently succeed or fail
 Individual pick tasks may fail, but as long as one of the picks is successful and the container can be packed, then the job can be completed. However, the result of this is that another job may be created to rectify this situation. 
 
 [[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/taskStateMachine.png|alt=Task State Machine]]
+
+## ListTasks
+
+A list task is a task which constitutes a list of sub tasks. The task state of a list task is determined as:
+
+<pre><code>
+if (tasks.Any(e => e.TaskState == TaskState.InProgress))
+{
+    return TaskState.InProgress;
+}
+else if (tasks.Any(e => e.TaskState == TaskState.Unstarted))
+{
+    return TaskState.Unstarted;
+}
+else
+{
+    return TaskState.Completed;
+}
+</code></pre>
+
+### Unordered List Tasks
+
+The tasks within an unordered list task must all be completed for the list task to be complete, but can be completed in any order. 
+
+### Ordered List Tasks
+
+The tasks within an ordered list task must be completed sequentially. 
