@@ -1,5 +1,8 @@
 ## Operation contracts
 
+### GetMappingKeyCardSignature()
+
+Gets an array of bytes unique to the current configuration of the roadmap. If any serializable component of the roadmap changes (e.g. aliases of components, poses of nodes, moves) this will change. Effectively a checksum on the roadmap.
 
 ### GetAllMoveData
 
