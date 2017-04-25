@@ -1,7 +1,14 @@
 ## Operation contracts
 
+
+### GetAllMoveData
+
+Gets [[MoveData]] for every move in the roadmap.
+
+<code>IEnumerable<MoveData> moveData= GetAllMoveData();</code>
+
 ### GetAllNodeData
 
-This simply gets [[NodeData]] for every node in the roadmap. 
+Gets [[NodeData]] for every node in the roadmap. 
 
 <code>IEnumerable<NodeData> nodeData = GetAllNodeData();</code>
