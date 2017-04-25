@@ -20,4 +20,6 @@ Gets an array of bytes unique to the current configuration of the roadmap. If an
 
 ### GetTrajectory()
 
+Gets [[WaypointData]] for a specific move in the roadmap.
+
 <code>IEnumerable<WaypointData> waypointData = GetTrajectory(int moveId);</code>
