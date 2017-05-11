@@ -8,10 +8,6 @@ The job builder service is used to create [[jobs]] for the scheduler.
 
 Used to create a new job.
 
-<code> 
-    JobData CreateJob();
-</code>
-
 ### CreateListTask
 
 ### CreateNodeTask
