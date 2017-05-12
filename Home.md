@@ -4,7 +4,7 @@ This repository is targeted for software developers integrating automated guided
 
 ## Quickstart
 
-Just getting started? Follow the [[Quickstart]] guide to get yourself familiar with scheduling services and clients.
+Just getting started? Follow the [[Demo server quickstart]] guide to set yourself up a demo server mocking the services hosted by scheduling servers.
 
 ## Overview
 * [[Default ports]]
