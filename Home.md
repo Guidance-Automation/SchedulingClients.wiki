@@ -10,5 +10,9 @@ Just getting started? Follow the [[Quickstart]] guide to get yourself familiar w
 * [[Default ports]]
 
 ## Hosted Services
+* [[Agent service]
 * [[Job builder service]]
+* [[Jobs State service]]
+* [[Job State service]]
 * [[Roadmap service]]
+* [[Servicing service]]
