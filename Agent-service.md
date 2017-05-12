@@ -1,0 +1,1 @@
+The agent service is used to obtain information on agents registered with the scheduler, it is wrapped in the scheduling client library by the [[AgentClient]].
