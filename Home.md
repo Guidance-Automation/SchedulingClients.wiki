@@ -9,10 +9,10 @@ Just getting started? Follow the [[Quickstart]] guide to get yourself familiar w
 ## Overview
 * [[Default ports]]
 
-## Hosted Services
-* [[Agent service]]
-* [[Job builder service]]
-* [[Jobs State service]]
-* [[Job State service]]
-* [[Roadmap service]]
-* [[Servicing service]]
+## Hosted Services & client wrappers
+* [[Agent service]] wrapped by the [[Agent client]]
+* [[Job builder service]] wrapped by the [[Job Builder client]]
+* [[Jobs State service]] wrapped by the [[Jobs State client]]
+* [[Job State service]] wrapped by the [[Job State client]]
+* [[Roadmap service]] wrapped by the [[Roadmap client]]
+* [[Servicing service]] wrapped by the [[Servicing client]]
