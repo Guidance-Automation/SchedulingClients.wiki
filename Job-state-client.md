@@ -1,6 +1,6 @@
 ## Methods
 
-### Get job state
+### TryGetJobState
 
 Gets the state of a specific job.
 
