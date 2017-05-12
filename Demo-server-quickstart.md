@@ -1,6 +1,8 @@
-## Hosting a server
+## Configure windows
 
 Firstly, enable the [[Port sharing service]] and then lets make sure our [[firewall settings]] are set appropriately.
+
+## Hosting a server
 
 * Clone or download the scheduling clients repository.
 * Navigate to the <code>./Demo Servers</code> directory.
