@@ -22,7 +22,7 @@ Creates a new list task
 
 <code>
 ServiceOperationResult TryCreateListTask(int parentTaskId, bool isOrdered, out int listTaskId)
-<code>
+</code>
 
 ### TryCreateServicingTask
 
