@@ -1,6 +1,6 @@
 ## Methods
 
-### Abort all jobs
+### TryAbortAllJobs
 
 Aborts all jobs currently in progress.
 
@@ -8,7 +8,7 @@ Aborts all jobs currently in progress.
 ServiceOperationResult TryAbortAllJobs(out bool success)
 </code>
 
-### Abort job
+### TryAbortJob
 
 Aborts a specific job.
 
@@ -16,7 +16,7 @@ Aborts a specific job.
 ServiceOperationResult TryAbortJob(int jobId, out bool success)
 </code>
 
-### GetActiveJobIdsForAgent
+### TryGetActiveJobIdsForAgent
 
 Gets the active job ids for a specific agent.
 
