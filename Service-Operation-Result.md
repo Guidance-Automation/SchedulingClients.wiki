@@ -1,9 +1,6 @@
 Return argument from all service calls. 
 
-## Members
+## Properties
 
-### IsClientError
-
-<code>bool IsClientError</code>
-
-True if the error is client side. 
+*
+* IsClientError - True if the error is client side. 
