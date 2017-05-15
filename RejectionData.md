@@ -1,1 +1,0 @@
-A datacontract used for representing why a service call has been rejected.
