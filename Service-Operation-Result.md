@@ -4,6 +4,6 @@ Return argument from all service calls.
 
 ### IsClientError
 
-<code>bool> IsClientError</code>
+<code>bool IsClientError</code>
 
 True if the error is client side. 
