@@ -2,4 +2,4 @@ Return argument from all service calls.
 
 ## Members
 
-### <bool> IsClientError
+### <code><bool></code> IsClientError
