@@ -1,0 +1,1 @@
+The agent battery status service provides information regarding the battery status of agents managed by the scheduler.
