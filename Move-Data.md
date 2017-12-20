@@ -1,4 +1,4 @@
-A datacontract used for representing information on Moves within the roadmap.
+A data contract used for representing information on Moves within the roadmap.
 
 ## Members
 
