@@ -1,4 +1,4 @@
-A data contract used for representing information on nodes within the roadmap.
+A data contract used for representing information on nodes on the map.
 
 ## Members
 
