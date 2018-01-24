@@ -30,3 +30,7 @@ The tasks within an unordered list task must all be completed for the list task 
 ### Ordered List Tasks
 
 The tasks within an ordered list task must be completed sequentially. 
+
+### Pipelined Tasks
+
+The tasks within a pipelined task must be completed sequentially yet may have several tasks from within the pipeline in the in progress state at the same time.
