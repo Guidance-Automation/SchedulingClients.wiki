@@ -54,12 +54,16 @@ Issues a new directive to a task
 
 <code>
 ServiceOperationResult TryIssueDirective(int taskId, int parameterId, byte value)
-
+</code>
+<code>
 ServiceOperationResult TryIssueDirective(int taskId, int parameterId, short value)
-
+</code>
+<code>
 ServiceOperationResult TryIssueDirective(int taskId, int parameterId, ushort value)
-
+</code>
+<code>
 ServiceOperationResult TryIssueDirective(int taskId, int parameterId, float value)
-
+</code>
+<code>
 ServiceOperationResult TryIssueDirective(int taskId, int parameterId, IPAddress value)
 </code>
