@@ -15,5 +15,5 @@ Just getting started? Follow the [[demo server quickstart]] guide to set yoursel
 * [[Job builder service]] wrapped by the [[Job builder client]]
 * [[Jobs state service]] wrapped by the [[Jobs state client]]
 * [[Job state service]] wrapped by the [[Job state client]]
-* [[Roadmap service]] wrapped by the [[Roadmap client]]
+* [[Map service]] wrapped by the [[Map client]]
 * [[Servicing service]] wrapped by the [[Servicing client]]
