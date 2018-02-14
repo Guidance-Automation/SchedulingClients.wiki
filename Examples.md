@@ -1,5 +1,5 @@
 # Conveyor Scenario
-
+![Conveyor Scenario Image](https://github.com/GuidanceAutomation/SchedulingClients/wiki/ConveyorScenario.png)
 
 ## Scenario Description
 In this scenario, we wish to create a job to have an AGV drive under a drop off conveyor to collect a box full of goods and then take the box to a final destination, where the box will be removed.
