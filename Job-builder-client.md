@@ -21,7 +21,7 @@ ServiceOperationResult TryCreateJob(out JobData jobData)
 Creates a new list task
 
 <code>
-ServiceOperationResult TryCreateListTask(int parentTaskId, listTaskType listTaskType, out int listTaskId)
+ServiceOperationResult TryCreateListTask(int parentTaskId, ListTaskType listTaskType, out int listTaskId)
 </code>
 
 ### TryCreateServicingTask
