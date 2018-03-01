@@ -10,17 +10,9 @@ Used to commit a job.
 
 Used to create a new job.
 
-### CreateUnorderedListTask
+### ListTask
 
-Used to create a new unordered list task.
-
-### CreateOrderedListTask
-
-Used to create a new ordered list task.
-
-### CreatePipelinedTask
-
-Used to create a new pipelined task.
+Used to create a new list task.
 
 ### CreateServicingTask
 
