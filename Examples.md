@@ -13,7 +13,7 @@ First we create a new job:
 
 Next we create a pipelined task. Pipelined tasks are made up purely of move tasks and allow for the waypoints relating to several successive move tasks to be placed in the vehicle's buffer. By doing this we can ensure that the AGV will never slow down due to a lack of waypoints.
 
-<pre>TryCreatePipelinedTask(jobData.OrderedListTaskId, out pipelinedListTaskId);</pre>
+<pre>TryCreateListTask(jobData.OrderedListTaskId, ListTaskType.Pipelined, out pipelinedListTaskId);</pre>
 
 Now we want to add a move tasks to send the AGV to the traffic light for the conveyor (Node 2) and then to its final destination (Node 4).
 
