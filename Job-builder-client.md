@@ -16,12 +16,28 @@ Creates a new job in the assembly state
 ServiceOperationResult TryCreateJob(out JobData jobData)
 </code>
 
-### TryCreateListTask
+### TryCreateUnorderedListTask
 
-Creates a new list task
+Creates a new unordered list task
 
 <code>
-ServiceOperationResult TryCreateListTask(int parentTaskId, ListTaskType listTaskType, out int listTaskId)
+ServiceOperationResult TryCreateUnorderedListTask(int parentTaskId, out int listTaskId)
+</code>
+
+### TryCreateOrderedListTask
+
+Creates a new ordered list task
+
+<code>
+ServiceOperationResult TryCreateOrderedListTask(int parentTaskId, bool isFinalised, out int listTaskId)
+</code>
+
+### TryCreatePipelinedTask
+
+Creates a new pipelined task
+
+<code>
+ServiceOperationResult TryCreatePipelinedTask(int parentTaskId, out int listTaskId)
 </code>
 
 ### TryCreateServicingTask
