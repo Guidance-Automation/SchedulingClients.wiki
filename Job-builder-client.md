@@ -37,7 +37,7 @@ ServiceOperationResult TryCreateOrderedListTask(int parentTaskId, bool isFinalis
 Creates a new pipelined task
 
 <code>
-ServiceOperationResult TryCreatePipelinedTask(int parentTaskId, out int listTaskId)
+ServiceOperationResult TryCreatePipelinedTask(int parentTaskId, bool isFinalised, out int listTaskId)
 </code>
 
 ### TryCreateServicingTask
