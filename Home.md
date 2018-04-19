@@ -8,6 +8,7 @@ Just getting started? Follow the [[demo server quickstart]] guide to set yoursel
 
 ## Overview
 * [[Default ports]]
+* [[Examples]]
 
 ## Hosted Services & client wrappers
 * [[Agent service]] wrapped by the [[Agent client]]
