@@ -14,6 +14,7 @@ Just getting started? Follow the [[demo server quickstart]] guide to set yoursel
 ## Hosted Services & client wrappers
 * [[Agent service]] wrapped by the [[Agent client]]
 * [[Agent battery status service]] wrapped by the [[Agent battery status client]]
+* [[Agent state cast service]] wrapped by the [[Agent state cast client]]
 * [[Job builder service]] wrapped by the [[Job builder client]]
 * [[Jobs state service]] wrapped by the [[Jobs state client]]
 * [[Job state service]] wrapped by the [[Job state client]]
