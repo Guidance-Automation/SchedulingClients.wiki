@@ -9,6 +9,7 @@ Just getting started? Follow the [[demo server quickstart]] guide to set yoursel
 ## Overview
 * [[Default ports]]
 * [[Examples]]
+* [[Node Task and Job State Diagrams]]
 
 ## Hosted Services & client wrappers
 * [[Agent service]] wrapped by the [[Agent client]]
