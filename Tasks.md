@@ -2,7 +2,7 @@ Tasks are defined as components of a job which can independently succeed or fail
 
 Individual pick tasks may fail, but as long as one of the picks is successful and the container can be packed, then the job can be completed. However, the result of this is that another job may be created to rectify this situation. 
 
-[[https://github.com/GuidanceAutomation/SchedulingClients/blob/master/_wikiAssets/_images/taskStateMachine.png|alt=Task State Machine]]
+[[https://raw.githubusercontent.com/wiki/GuidanceAutomation/SchedulingClients/Node%20Task%20State%20Diagram.png|alt=Task State Machine]]
 
 ## ListTasks
 
