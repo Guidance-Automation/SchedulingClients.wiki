@@ -9,21 +9,48 @@ Individual pick tasks may fail, but as long as one of the picks is successful an
 A list task is a task which constitutes a list of sub tasks. The task state of a list task is determined as:
 
 <pre><code>
-if (tasks.Count == 0)
+if (Tasks.Any() && Tasks.All(t => t.TaskStatus.InTerminalState()))
 {
-    return TaskStatus.Assembly;
-}
-else if (tasks.All(e => e.TaskStatus.InEndState()))
-{
-    return TaskStatus.Completed;
-}
-else if (tasks.Any(e => e.TaskStatus == TaskStatus.InProgress))
-{
-    return TaskStatus.InProgress;
+    if (IsFinalised)
+    {
+        return TaskStatus.Completed;
+    }
+    else
+    {
+        if (Editing)
+        {
+            return TaskStatus.Editing;
+        }
+        else
+        {
+            return TaskStatus.PendingFurtherInstruction;
+        }
+    }
 }
 else
 {
-    return TaskStatus.Unstarted;
+    if (Tasks.All(t => t.TaskStatus.InPreparationState()))
+    {
+        if (Editing)
+        {
+            return TaskStatus.Assembly;
+        }
+        else
+        {
+            return TaskStatus.Unstarted;
+        }
+    }
+    else
+    {
+        if (Editing)
+        {
+            return TaskStatus.Editing;
+        }
+        else
+        {
+            return TaskStatus.InProgress;
+        }
+    }
 }
 </code></pre>
 
