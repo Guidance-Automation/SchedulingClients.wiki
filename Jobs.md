@@ -7,9 +7,26 @@ A job has six enumerable states defined as:
 * 0 = Assembly
 * 1 = Assigning
 * 2 = Waiting
-* 3 = InProgress
-* 4 = Complete
+* 3 = In Progress
+* 4 = Completed
 * 5 = Aborted
+* 6 = Editing
+* 7 = Aborting
+* 8 = In Progress Under Fault
+* 9 = Failure Imminent
+* 10 = Failed
+* 11 = Completed Under Fault
+* 12 = Editing Under Fault
+
+![Job State Machine](https://raw.githubusercontent.com/wiki/GuidanceAutomation/SchedulingClients/Job%20State%20Diagram.png)
+
+Key:
+* White = Start State
+* Grey = Intermediate State
+* Yellow = Terminating State (The only transition from a terminating state is to a terminal state)
+* Green = Success State
+* Red = Failure State
+* Orange = Inconclusive State
 
 ## Assembly
 
