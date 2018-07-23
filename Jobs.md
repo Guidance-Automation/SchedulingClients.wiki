@@ -28,26 +28,46 @@ Key:
 * Red = Failure State
 * Orange = Inconclusive State
 
-## Assembly
+## Job States
+### Assembly
 
 Assembly describes a job that is still under construction. I.e. a job has been created with the job builder service, but tasks are still being added to it. This is the only state in which tasks may be added.
 
-## Assigning
+### Assigning
 
 Assigning describes a job that is has all the tasks added to it, but currently has no agent assigned to carry it out. An example of this would be a job in a job pool that can be assigned to any agent in the future.
 
-## Waiting
+### Waiting
 
 Waiting describes a job that is assigned to a specific agent, but has not yet been started. An agent may have multiple waiting jobs against it.
 
-## InProgress
+### InProgress
 
 InProgress describes a job that an agent is actively pursuing. 
 
-## Complete
+### Complete
 
 Complete describes a job that has been successfully completed.
 
-## Aborted
+### Aborted
 
-Aborted describes a job that was aborted. A job can be aborted in any state other that completion. 
+Aborted describes a job that was aborted. A job can be aborted in any state other that completion and those listed as under fault (as attempting an abort in such a state will cause the job to be consider as failed instead of aborted). 
+
+### Editing
+
+The job is being edited after it has been committed (To distinguish it from assembly). Jobs that are being edited will not allow for any new node tasks to be worked on for as long as they are in an editing state.
+
+### InProgressUnderFault
+Similar to the in progress state, except some form of fault has occurred while carrying out the job. By default, when a task is flagged with a fault, so too is the job the task is part of and each must be dealt with individually.
+
+### FailureImminent
+An abort attempt has been made while the job has a fault, indicating the fault is severe enough to consider the job failed. Since it is impossible to reverse the indication of failure via an abort attempt, this state purely serves to describe a job that still has some part of it being carried out, but is doomed to be considered failed sooner or later.
+
+### Failed
+An abort attempt was made against the job while it had a fault, indicating the fault was severe enough to consider the job failed.
+
+### CompletedUnderFault
+Similar to the completed state, except some form of fault has occurred while carrying out the job. By default, when a task is flagged with a fault, so too is the job the task is part of and each must be dealt with individually. Because moNitrav cannot determine whether or not the fault is severe enough to distinguish between whether the job is completed or failed, this state is not a terminal state, and requires some kind of external action to make this decision, either by resolving the fault to indicate success or aborting the job to indicate failure.
+
+### EditingUnderFault
+Similar to the editing state, except some form of fault has occurred while carrying out the job. By default, when a task is flagged with a fault, so too is the job the task is part of and each must be dealt with individually.
