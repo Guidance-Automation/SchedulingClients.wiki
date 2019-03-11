@@ -69,19 +69,19 @@ ServiceOperationResult TryCreateMovingTask(int parentListTaskId, int nodeId, out
 Issues a new directive to a task
 
 <code>
-ServiceOperationResult TryIssueDirective(int taskId, int parameterId, byte value)
+ServiceOperationResult TryIssueDirective(int taskId, string parameterAlias, byte value)
 </code>
 <code>
-ServiceOperationResult TryIssueDirective(int taskId, int parameterId, short value)
+ServiceOperationResult TryIssueDirective(int taskId, string parameterAlias, short value)
 </code>
 <code>
-ServiceOperationResult TryIssueDirective(int taskId, int parameterId, ushort value)
+ServiceOperationResult TryIssueDirective(int taskId, string parameterAlias, ushort value)
 </code>
 <code>
-ServiceOperationResult TryIssueDirective(int taskId, int parameterId, float value)
+ServiceOperationResult TryIssueDirective(int taskId, string parameterAlias, float value)
 </code>
 <code>
-ServiceOperationResult TryIssueDirective(int taskId, int parameterId, IPAddress value)
+ServiceOperationResult TryIssueDirective(int taskId, string parameterAlias, IPAddress value)
 </code>
 
 ### TryBeginEditingJob
