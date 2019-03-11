@@ -84,14 +84,6 @@ ServiceOperationResult TryIssueDirective(int taskId, int parameterId, float valu
 ServiceOperationResult TryIssueDirective(int taskId, int parameterId, IPAddress value)
 </code>
 
-### TryFinaliseTask
-
-Finalises a non-finalised OrderedListTask or PipelinedTask
-
-<code>
-ServiceOperationResult TryFinaliseTask(int taskId)
-</code>
-
 ### TryBeginEditingJob
 
 Puts a job into the Editing state
@@ -105,21 +97,21 @@ ServiceOperationResult TryBeginEditingJob(int jobId)
 Puts a job that was being edited back into its previous state
 
 <code>
-ServiceOperationResult TryFinishEditingJob
+ServiceOperationResult TryFinishEditingJob(int jobId)
 </code>
 
 ### TryBeginEditingTask
 
-Puts a task into an editable state
+Puts a list task into an editable state
 
 <code>
-ServiceOperationResult TryBeginEditingTask
+ServiceOperationResult TryBeginEditingTask(int taskId)
 </code>
 
 ### TryFinishEditingTask
 
-Puts a task that was being edited back into its previous state
+Puts a list task that was being edited back into its previous state
 
 <code>
-ServiceOperationResult TryFinishEditingTask
+ServiceOperationResult TryFinishEditingTask(int taskId)
 </code>
