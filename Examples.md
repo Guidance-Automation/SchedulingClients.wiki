@@ -30,6 +30,53 @@ Now, my vehicle's controller software won't know when the pick or drop is done -
 
 After this is done, the job will be fully completed and the vehicle will be available for more work.
 
+# Destination Change Scenario
+
+## Scenario Description
+I know the location of my vehicle's pick at #N42, but I don't know where the vehicle should drop the item until after it has performed the pick. In this case, I should use Await tasks and job/task editing to accomplish what I want.
+
+## Scheduling Client Calls
+First, I'll create my job and the Servicing tasks to perform the pick (in this case, my vehicle has an automatic picking mechanism and the controller knows when the pick is complete):
+
+<code>
+TryCreateJob(out jobData)</code><br/>
+<code>
+TryCreateServicingTask(jobData.RootOrderedListTaskId, 42, ServiceType.Execution, out pickTaskId)
+</code>
+<br/>
+In addition, I need to issue a directive to tell the vehicle to actually do a dock at this location - I set my map up so that a vehicle doesn't have to dock at this location, but I want it to as part of this task so I'll issue that directive now (note that in this example, my example DockType parameter is encapsulated as an enumerated value, but needs to be submitted to the scheduler as a raw byte):
+
+<code>
+TryIssueDirective(pickTaskId, "DockType", 1)
+</code><br/>
+
+Next, I need to create an Await task at a node that is positioned **before any of the possible drop nodes.** This way, the vehicle will attempt to drive to the awaiting location until such a time that new work is added to the job, in which case it will move on from the awaiting location and perform any new tasks.
+
+<code>TryCreateAwaitingTask(jobData.RootOrderedListTaskId, 13, out awaitTaskId)</code><br/>
+
+Now, by listening to updates on the TaskStatusClient, I can check for if any task updates that come through have an Id mathcing my stored pickTaskId, and if that job has been completed. At this point, I know where the vehicle needs to drop the item it picked (my goods management system has told my middleware system where to drop the particular item that was picked) so I can now edit my job and task to include the known drop location at #N23 using the following calls:
+
+<code>
+TryBeginEditingJob(jobData.JobId)
+</code><br/>
+<code>
+TryBeginEditingTask(jobData.RootOrderedListTaskId)
+</code><br/>
+<code>
+TryCreateServicingTask(jobData.RootOrderedListTaskId, 23, ServiceType.Execution, out dropTaskId)
+</code><br/>
+<code>
+TryIssueDirective(dropTaskId, "DockType", 2)
+</code><br/>
+<code>
+TryFinishEditingTask(jobData.RootOrderedListTaskId)
+</code><br/>
+<code>
+TryFinishEditingJob(jobData.JobId)
+</code><br/>
+
+Now that I've finished editing my job with the new task, the Await task I created before will be completed automatically and the vehicle will proceed to perform the new servicing task that I created and issued a directive for.
+
 # Conveyor Scenario
 ![Conveyor Scenario Image](https://github.com/GuidanceAutomation/SchedulingClients/wiki/ConveyorScenario.png)
 
