@@ -124,7 +124,7 @@ Creates a new awaiting task
 ServiceOperationResult TryCreateAwaitingTask(int parentListTaskId, int nodeId, out int awaitTaskId)
 </code>
 <br/>
-An awaiting task will not be completed even if the vehicle reaches the specified node, and **can only be added to an ordered list task**. If any tasks exist within the parent list task after the await task, then the await task will be automatically completed so that the other work can be done. 
+An awaiting task will not be completed even if the vehicle reaches the specified node, and can only be added to an ordered list task. If any tasks exist within the parent list task after the await task, then the await task will be automatically completed so that the other work can be done. 
 
 These tasks are useful when, for example, the picking locations for a vehicle are known but the dropping locations are not known at the time of job creation. An awaiting task can be used to hold the job before the final destination is known. Then, when the final destination is known, the await task will be completed by default and the other tasks added will be performed. 
 
