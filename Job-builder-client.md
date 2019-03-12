@@ -162,6 +162,8 @@ Directives allow for dynamic behaviour of a vehicle to occur. Directives are use
 
 Directives are useful because you may want a vehicle to perform a pick action at a node sometimes, but not always - for example, if that node is partway down an aisle in a warehouse, you don't want to perform a pick at every possible picking point on the way there. Instead of setting those picks statically on the map, directives can be set on the servicing tasks at those points as and when they are needed. 
 
+Directives can only be issued on ServicingTasks where the service is taking place at a node where the particular parameter you want to issue a directive for is enabled.
+
 * The taskId argument specifies the servicing task that you are issuing the directive to. Note that for this to work properly, the directive you're assigning **must** be enabled at the node you're servicing.
 * The parameterAlias argument specifies the name of the parameter for which you are issuing a directive - for example, <code>"dockType"</code>. 
 * The value argument determines what value to issue as part of this directive - for instance, you might issue a "height" directive as <code>1000</code>, or an "address" directive as <code>IPAddress.Parse("192.66.1.95")</code>.
