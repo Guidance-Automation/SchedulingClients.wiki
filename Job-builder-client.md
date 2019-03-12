@@ -28,7 +28,7 @@ Calling this will create a new, clean job to work with. The job will begin in th
 
 Note that every job contains an ordered list task by default, known as the rootOrderedListTask - this is where any additional tasks that you want to be completed will be added.
 
-* The out argument jobData contains information about the job created - its Id and its root ordered list task's Id being the most important.
+* The out argument jobData contains information about the job created - particularly, its Id and its root ordered list task's Id.
 
 ### TryCreateUnorderedListTask
 
